@@ -10,7 +10,7 @@
 - Unsupervised agentic tools are not permitted.
 - If you can't explain and defend every line, don't submit it.
 - During review: engage with feedback, don't just regenerate and resubmit. "The AI wrote it" isn't a valid answer.
-- When reviewing, don't post AI-generated review comments or summaries without fact-checking them yourself.
+- When reviewing, don't post AI-generated review comments without fact-checking them yourself, don't post summaries but line-by-line comments about issues, abstain from large scale rewrite suggestions
 - Consequences: rejection, permanent ban for bot-like behaviour, or being blocked until you talk to the Governance Working Group.
 
 
@@ -45,7 +45,7 @@ Review is a conversation - when a reviewer raises a point with the contributor, 
 
 The contributor must be able to explain and defend every line of their contribution. 'The AI wrote it' is not an answer to a question or a critique - it is a statement that the responsibility this policy requires has not been met.
 
-Do not post AI-generated review comments. Maintainers can prompt an LLM themselves if they want its view; what a review contributes is human judgement, and that cannot be delegated. Do not post AI-generated summaries unless you have verified them and take responsibility for their content in full. All LLM output reads plausibly - establishing that it is also correct is the contributor's work, not the reader's.
+Do not post AI-generated review comments. Maintainers can prompt an LLM themselves if they want its view; what a review contributes is human judgement, and that cannot be delegated. It is also a social process, so do not post AI-generated summaries, but comment on specific issues on lines. Abstain from suggesting large scale code changes, but focus on flagging issues. Never post comments unless you have verified them and take responsibility for their content in full. All LLM output reads plausibly - establishing that it is also correct is the contributor's work, not the reader's.
 
 If your contribution quantity, quality and rate fall outside acceptable metrics as defined in the Default Metrics Framework or PSC issued Metrics Framework, contributions will be rejected without further review. If the behaviour is not addressed, you will be blocked from contributing until you have discussed the matter with the Governance Working Group.
 
